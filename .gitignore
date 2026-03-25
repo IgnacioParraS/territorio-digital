@@ -1,0 +1,12 @@
+# Dependencias instaladas (se regeneran con npm install)
+node_modules/
+
+# Carpeta de compilación (se regenera con npm run build)
+dist/
+
+# Archivos de sistema operativo
+.DS_Store
+
+# Variables de entorno locales (nunca subir al repositorio)
+.env
+.env.local
